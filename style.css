@@ -1,0 +1,12 @@
+.fundo{
+    background-color: #F8FAFC
+}
+
+.titulo{
+    display: flex;
+    background-color: #14213D;
+}
+
+.titulo-texto{
+    color: #E2E8F0
+}
