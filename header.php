@@ -11,6 +11,7 @@
             <ul>
                 <li><a href="index.php">Home</a></li>
                 <li><a href="">Templates</a></li>
+                <li><a href="">Destaques</a></li>
                 <li><a href="">Recomendações</a></li>
                 <li><a href="">Contactos</a></li>
             </ul>

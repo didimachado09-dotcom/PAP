@@ -3,11 +3,46 @@
     background-color: #14213D;
 }
 
-.titulo-texto{
+.texto1{
     color: #E2E8F0
+}
+.texto2{
+    color: #1E293B
 }
 .Tesquerda{
     margin-left: 25px;
     width : 50%;
     height: 250px;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #E2E8F0;
+    width: 260px;
+    height: 40px;
+    border-radius: 5px;
+}
+
+input[type="text"]{
+    background-color: #E2E8F0;
+    height: 35px;
+    border: none;
+    outline: none;
+    width: 160px;
+}
+
+button[type="submit"]{
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    background-color: #2563EB;
+    height: 25px;
+    color: #E2E8F0;
+    transition: background 0.3s ease;
+}
+
+button[type="submit"]:hover{
+    background-color: #1E293B;
+    transition: background 0.3s ease;
 }
