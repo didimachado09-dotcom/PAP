@@ -3,6 +3,6 @@ window.addEventListener('scroll', function() {
     if (window.scrollY > 50) {
         header.style.background = '#14213D;';
     } else {
-        header.style.background = 'transparent';
+        header.style.background = '#14213D';
     }
 });

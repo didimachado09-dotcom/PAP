@@ -16,8 +16,8 @@
     </style>
 </head>
 <body>
-    <div style = "background-color: #14213D;"> <! -- Cabeçalho da página -- >
     <?php include 'header.php'; ?>
+    <div class = "hero"> <! -- Cabeçalho da página -- >
     <div class ="titulo">
         <div class = "Tesquerda">
             <h1 class ="texto1" style = "font-size: 42px;">Mercado Profissional com Templates<br>Para cada Projeto</h1>
@@ -34,18 +34,19 @@
         <div></div> <! -- Espaço vazio para a imagem  -- >
     </div>
     </div>
+    <div class="degrade"></div>
     <br>
     <br>
     <div class = "templates">
         <h1 class ="texto1">Descarregue templates ilimitados<br>feitos por diversos designers<br>e mantenha-se actualizado</h1>
-        <p class ="texto1">O melhor lugar para encontrartemplates profissionais</p>
-        <a href =""> <button>Descarregar Templates</button></a>
+        <p class ="texto1">O melhor lugar para encontrar templates profissionais</p>
+        <a href =""><button class = "btn-templates">Descarregar Templates <i class="fa-solid fa-arrow-up-right-from-square"></i></button></a>
     </div>
     <br>
     <br>
     <div class = "recomendacoes">
-        <h1 class ="texto2">Recomendações</h1>
-        <p class ="texto2">Templates recomendados para si</p>
+        <h1 align="center" class ="texto2">Recomendações</h1>
+        <p align="center" class ="texto2">Templates recomendados para si</p>
         <div class = "recomendacoes-container">
             <div class = "recomendacao">
                 <img src = "imagens/template1.png" alt = "Template 1">

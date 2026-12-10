@@ -1,6 +1,5 @@
 .titulo{
     display: flex;
-    background-color: #14213D;
 }
 
 .texto1{
@@ -44,5 +43,44 @@ button[type="submit"]{
 
 button[type="submit"]:hover{
     background-color: #1E293B;
+    transition: background 0.3s ease;
+}
+
+.hero {
+    background-color: #14213D;
+}
+
+.degrade {
+    height: 80px;                
+    background: linear-gradient(
+        to bottom,
+        #14213D 0%,              
+        #F8FAFC 100%             
+    );
+}
+
+.templates{
+    margin-left: 17vw;
+    background-color: #14213D;
+    border-radius: 15px;
+    padding-left: 25px;
+    padding-top: 5px;
+    padding-bottom: 25px;
+    width: 66vw;
+}
+
+.btn-templates{
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    background-color: #2563EB;
+    height: 35px;
+    color: #E2E8F0;
+    transition: background 0.3s ease;
+}
+
+.btn-templates:hover{
+    color: #1E293B;
+    background-color: #E2E8F0;
     transition: background 0.3s ease;
 }
